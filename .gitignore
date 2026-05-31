@@ -1,0 +1,18 @@
+# Terraform state and local runtime files
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+crash.log
+.crash
+
+# Local tfvars for environments (keep example files only)
+*.tfvars
+!*.tfvars.example
+
+# Terraform lock files and plugin cache
+.terraform.lock.hcl
+
+# Editors/OS temp files
+.DS_Store
+Thumbs.db

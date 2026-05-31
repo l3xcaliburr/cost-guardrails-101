@@ -1,0 +1,15 @@
+aws_region          = "us-east-1"
+name_prefix         = "cost-demo-sandbox"
+ami_id              = "ami-0c1234567890abcde"
+instance_type       = "t3.large"
+create_budget_stack = true
+alert_email         = "student-alert@example.com"
+budget_limit_usd    = 20
+
+# Proper governance tags
+resource_tags = {
+  owner = "student-team"
+  env   = "sandbox"
+  app   = "cost-guardrails-101"
+  ttl   = "24h"
+}
